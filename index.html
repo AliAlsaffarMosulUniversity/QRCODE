@@ -337,6 +337,19 @@ html[data-theme=dark] .isf span{background:#16305f;color:#bfe3ff;border-color:#3
 html[data-theme=dark] .ishow{background:#12254a;color:#d5e6ff;border-color:#38a8f0}
 html[data-theme=dark] .isx{background:#16305f;border-color:#3b82c4;color:#bfe3ff}
 html[data-theme=dark] .iic img{border-color:#0f2147}
+
+/* blinking eye */
+.vi .eye{overflow:visible;filter:drop-shadow(0 2px 3px rgba(42,125,214,.35))}
+.vi .lid{animation:lidT 4.2s ease-in-out infinite}
+.vi .lid2{animation:lidB 4.2s ease-in-out infinite}
+.vi .ball{animation:look 4.2s ease-in-out infinite}
+@keyframes lidT{0%,40%,56%,100%{transform:translateY(0)}46%,50%{transform:translateY(17px)}}
+@keyframes lidB{0%,40%,56%,100%{transform:translateY(0)}46%,50%{transform:translateY(-17px)}}
+@keyframes look{0%,12%{transform:translateX(0)}20%,32%{transform:translateX(-5px)}42%,100%{transform:translateX(0)}70%{transform:translateX(5px)}}
+html[data-theme=dark] .vi .lid,html[data-theme=dark] .vi .lid2{fill:#16305f}
+html[data-theme=dark] .vi .eye path:last-child{stroke:#7dd3fc}
+html[data-theme=dark] .vi .eye rect:first-of-type{fill:#eaf3ff}
+@media(prefers-reduced-motion:reduce){.vi .lid,.vi .lid2,.vi .ball{animation:none}}
 </style>
 </head>
 <body>
@@ -375,7 +388,7 @@ html[data-theme=dark] .iic img{border-color:#0f2147}
   <div class="fw">
     <div class="mid">
       <div class="qr"><img src="qr.png" alt="QR"><div><b data-i="scan">امسح الرمز</b><span data-i="scan2">لفتح الدليل من هاتفك</span><br><button id="share" type="button" data-i="share">نسخ رابط الدليل</button></div></div>
-      <div class="vis" id="vis" hidden><i class="vi">👁</i><div><span data-i="visL">عدد الزيارات</span><b id="visN">0</b></div></div>
+      <div class="vis" id="vis" hidden><i class="vi"><svg class="eye" viewBox="0 0 48 32" width="34" height="23" aria-hidden="true"><defs><clipPath id="eyc"><path d="M2 16C9 6 16 2 24 2s15 4 22 14c-7 10-14 14-22 14S9 26 2 16z"/></clipPath></defs><g clip-path="url(#eyc)"><rect width="48" height="32" fill="#fff"/><g class="ball"><circle cx="24" cy="16" r="9.5" fill="#2a7dd6"/><circle cx="24" cy="16" r="5" fill="#0b1f4a"/><circle cx="21" cy="12.5" r="2.2" fill="#fff"/></g><rect class="lid" x="0" y="-18" width="48" height="20" fill="#7dc3f5"/><rect class="lid2" x="0" y="30" width="48" height="20" fill="#7dc3f5"/></g><path d="M2 16C9 6 16 2 24 2s15 4 22 14c-7 10-14 14-22 14S9 26 2 16z" fill="none" stroke="#1f5fae" stroke-width="2.4" stroke-linejoin="round"/></svg></i><div><span data-i="visL">عدد الزيارات</span><b id="visN">0</b></div></div>
     </div>
     <div class="ftx" data-i="foot">المكتبة الرقمية – كلية الإدارة والاقتصاد<br>جامعة الموصل</div>
   </div>
