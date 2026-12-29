@@ -6,7 +6,7 @@ service cloud.firestore {
     function isAdmin() {
       return request.auth != null
         && request.auth.token.email_verified == true
-        && request.auth.token.email in ['library-unit.ba@uomosul.edu.iq'];
+        && request.auth.token.email in ['library-unit.ba@uomosul.edu.iq','ali_alsaffar@uomosul.edu.iq'];
     }
     function validRecord() {
       let d = request.resource.data;
