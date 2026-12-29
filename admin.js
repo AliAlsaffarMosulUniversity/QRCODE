@@ -77,7 +77,7 @@ html[data-theme=dark] #adm th,html[data-theme=dark] #adm td{border-color:#2f6fb5
     root.innerHTML = `<div class="box"><button class="x" type="button" id="admX" aria-label="إغلاق">✕</button>${inner}<div id="admMsg"></div></div>`;
     $a("#admX").onclick = close;
   }
-  function close() { if (root) { root.remove(); root = null; } }
+  function close() { if (root) { root.remove(); root = null; } if (location.hash === "#admin") history.replaceState(null, "", location.pathname + location.search); }
 
   function viewLogin(err) {
     shell(`<h2>🔒 دخول الإدارة</h2><div class="sub">لإضافة الرسائل والأطاريح وتعديلها. الدخول بحساب جوجل المخوَّل فقط.</div>
