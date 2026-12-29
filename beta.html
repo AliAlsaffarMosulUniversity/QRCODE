@@ -444,7 +444,7 @@ let LANG="ar";try{const u=new URLSearchParams(location.search).get("lang");LANG=
 const X=(a,b)=>LANG==="en"?b:a;
 const TYPES_EN=["PhD dissertation","Master's thesis","Higher diploma","Quality diploma"];
 const DEPTS_EN=["Business Administration","Accounting","Economics","Industrial Management","Financial & Banking Sciences","Information Systems","Marketing","Hospital Management"];
-const FB={apiKey:"AIzaSyApO16yv3JhWYvGWaSalb6-6c96tFx3fqc",authDomain:"library-guide-mosul.firebaseapp.com",projectId:"library-guide-mosul",appId:"1:404160351503:web:2a6316414a600d4112027a",admins:["library-unit.ba@uomosul.edu.iq"]};/* Firebase: fill these 4 values to enable the admin panel (see ADMIN-SETUP.md) */
+const FB={apiKey:"AIzaSyApO16yv3JhWYvGWaSalb6-6c96tFx3fqc",authDomain:"library-guide-mosul.firebaseapp.com",projectId:"library-guide-mosul",appId:"1:404160351503:web:2a6316414a600d4112027a",admins:["library-unit.ba@uomosul.edu.iq","ali_alsaffar@uomosul.edu.iq"]};/* Firebase: fill these 4 values to enable the admin panel (see ADMIN-SETUP.md) */
 const TL=()=>LANG==="en"?TYPES_EN:TYPES,DL=()=>LANG==="en"?DEPTS_EN:DEPTS;
 const norm=s=>String(s||"").toLowerCase().replace(/[ً-ْـ]/g,"").replace(/[أإآٱ]/g,"ا").replace(/ى/g,"ي").replace(/ة/g,"ه").replace(/ؤ/g,"و").replace(/ئ/g,"ي").replace(/\s+/g," ").trim();
 const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
